@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/eye-open.svg" alt="Insomniacs: a blue eye with three dots on a white-to-silver tile" width="112">
+  <img src="docs/assets/app-icon.png" alt="Insomniacs: a blue eye with three white dots on a silver tile" width="140">
 </p>
 
 <h1 align="center">Insomniacs</h1>
