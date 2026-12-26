@@ -52,6 +52,10 @@ a notification crash that could interrupt longer awake sessions. I also made sur
 OpenCode gets the same default keep-running protection as Claude and Codex.
 The three dots in the new eye are for **Claude, Codex, and OpenCode**.
 
+<p align="center"><img src="docs/assets/popover.png" alt="The menu bar popover, asleep and during a session" width="616"></p>
+
+<p align="center">For this window, choose <strong>Popover</strong> under <strong>Settings › Menu bar</strong>.</p>
+
 ## Install
 
 This port by [MehrzadArianMehr](https://github.com/MehrzadArianMehr) is based on
