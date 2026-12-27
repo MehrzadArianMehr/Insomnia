@@ -70,6 +70,10 @@ is also available.
 3. Unzip the download and open **Install Insomniacs.command**. Confirm the
    prompt and enter your Mac administrator password in Terminal.
 
+From version 0.5.0, Insomniacs keeps itself up to date: a few times a day it
+asks GitHub for a new version, checks the download, and runs its installer.
+It never does so during a session. Updating needs no password: the permission from the first installation is used again. Turn this off, or check by hand, in Settings › Updates.
+
 The launcher and app are not notarized. macOS may block them the first time.
 After verifying the download, you can review that specific block in **System
 Settings → Privacy & Security → Open Anyway**. Alternatively, start the
